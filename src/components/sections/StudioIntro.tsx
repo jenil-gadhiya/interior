@@ -4,22 +4,25 @@ import { motion, useScroll, useTransform, animate, useInView } from "framer-moti
 import { useRef, useEffect, useState } from "react";
 
 function AnimatedNumber({ value, suffix = "" }: { value: number, suffix?: string }) {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
-  const [displayValue, setDisplayValue] = useState(0);
+  const ref = useRef<HTMLSpanElement>(null);
+  const isInView = useInView(ref, { once: true, margin: "0px" });
 
   useEffect(() => {
-    if (isInView) {
+    if (isInView && ref.current) {
       const controls = animate(0, value, {
-        duration: 2,
+        duration: 2.5,
         ease: "easeOut",
-        onUpdate: (val) => setDisplayValue(Math.floor(val))
+        onUpdate: (val) => {
+          if (ref.current) {
+            ref.current.textContent = Math.floor(val).toString() + suffix;
+          }
+        }
       });
       return controls.stop;
     }
-  }, [value, isInView]);
+  }, [value, isInView, suffix]);
 
-  return <span ref={ref}>{displayValue}{suffix}</span>;
+  return <span ref={ref}>0{suffix}</span>;
 }
 
 export default function StudioIntro() {

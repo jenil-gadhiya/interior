@@ -27,13 +27,13 @@ export default function Team() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="group"
+            className="group cursor-pointer"
           >
             <div className="aspect-[3/4] overflow-hidden bg-stone-secondary/20 mb-6">
               <img 
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?q=80&w=1974&auto=format&fit=crop" 
                 alt="Principal Architect" 
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700 md:group-hover:scale-105"
               />
             </div>
             <h3 className="font-serif text-2xl mb-1">Rohan Kapoor</h3>
@@ -45,13 +45,13 @@ export default function Team() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="group"
+            className="group cursor-pointer"
           >
             <div className="aspect-[3/4] overflow-hidden bg-stone-secondary/20 mb-6">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1974&auto=format&fit=crop" 
                 alt="Head of Interiors" 
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700 md:group-hover:scale-105"
               />
             </div>
             <h3 className="font-serif text-2xl mb-1">Meera Iyer</h3>
@@ -63,13 +63,13 @@ export default function Team() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="group"
+            className="group cursor-pointer"
           >
             <div className="aspect-[3/4] overflow-hidden bg-stone-secondary/20 mb-6">
               <img 
-                src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=1974&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop" 
                 alt="Technical Director" 
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700 md:group-hover:scale-105"
               />
             </div>
             <h3 className="font-serif text-2xl mb-1">Kabir Singh</h3>
