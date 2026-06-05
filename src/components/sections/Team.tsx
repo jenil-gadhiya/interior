@@ -31,7 +31,7 @@ export default function Team() {
           >
             <div className="aspect-[3/4] overflow-hidden bg-stone-secondary/20 mb-6">
               <img 
-                src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?q=80&w=1974&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1974&auto=format&fit=crop" 
                 alt="Principal Architect" 
                 className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700 md:group-hover:scale-105"
               />
